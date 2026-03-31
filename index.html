@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr.Frame 高身長外来</title>
+  <meta
+    name="description"
+    content="お子さまの成長を、採血・骨年齢・生活状況から丁寧に評価する高身長外来です。"
+  />
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans",
+        "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+      color: #0f172a;
+      background: #ffffff;
+      line-height: 1.7;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .hero {
+      background: linear-gradient(to bottom, #f0f9ff 0%, #ffffff 100%);
+      padding: 96px 0 88px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 8px 14px;
+      border: 1px solid #bae6fd;
+      border-radius: 999px;
+      color: #0369a1;
+      background: #ffffff;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 48px;
+      line-height: 1.25;
+      margin: 0 0 24px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-sub {
+      font-size: 18px;
+      color: #475569;
+      margin: 0 0 36px;
+      max-width: 680px;
+    }
+
+    .cta-copy {
+      font-size: 24px;
+      font-weight: 700;
+      margin: 0 0 20px;
+      color: #0f172a;
+    }
+
+    .button-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+      display: inline-block;
+      padding: 14px 22px;
+      border-radius: 16px;
+      font-weight: 700;
+      font-size: 16px;
+    }
+
+    .btn-primary {
+      background: #0284c7;
+      color: white;
+    }
+
+    .btn-secondary {
+      border: 1px solid #cbd5e1;
+      color: #0f172a;
+      background: white;
+    }
+
+    .hero-note {
+      margin-top: 18px;
+      font-size: 14px;
+      color: #64748b;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 24px;
+      padding: 32px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+    }
+
+    .card h3 {
+      margin: 0 0 16px;
+      font-size: 22px;
+    }
+
+    .card ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    .card li {
+      margin-bottom: 12px;
+    }
+
+    section {
+      padding: 88px 0;
+    }
+
+    .section-gray {
+      background: #f8fafc;
+      border-top: 1px solid #e2e8f0;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    h2 {
+      font-size: 34px;
+      line-height: 1.35;
+      margin: 0 0 18px;
+      letter-spacing: -0.01em;
+    }
+
+    .section-lead {
+      max-width: 760px;
+      color: #475569;
+      margin: 0 0 36px;
+      font-size: 17px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .box {
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+    }
+
+    .box h3 {
+      margin: 0 0 12px;
+      font-size: 22px;
+    }
+
+    .box p,
+    .box li {
+      color: #475569;
+      margin: 0;
+    }
+
+    .flow-step-title {
+      color: #0369a1;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+    }
+
+    .price {
+      font-size: 38px;
+      font-weight: 800;
+      margin: 6px 0 12px;
+    }
+
+    .muted {
+      color: #64748b;
+      font-size: 14px;
+    }
+
+    .cta-section {
+      background: #0284c7;
+      color: white;
+      text-align: center;
+      padding: 88px 0;
+    }
+
+    .cta-section h2 {
+      color: white;
+      margin-bottom: 20px;
+    }
+
+    .cta-section p {
+      max-width: 720px;
+      margin: 0 auto 32px;
+      color: #e0f2fe;
+      font-size: 17px;
+    }
+
+    .cta-section .btn-primary {
+      background: white;
+      color: #0369a1;
+    }
+
+    .footer {
+      padding: 36px 0 56px;
+      background: white;
+      color: #64748b;
+      font-size: 14px;
+    }
+
+    .footer p {
+      margin: 8px 0;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .grid-3,
+      .grid-4,
+      .two-col {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 72px 0 64px;
+      }
+
+      section {
+        padding: 72px 0;
+      }
+
+      h1 {
+        font-size: 36px;
+      }
+
+      h2 {
+        font-size: 28px;
+      }
+
+      .cta-copy {
+        font-size: 22px;
+      }
+
+      .card,
+      .box {
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <div class="badge">Dr.Frame 高身長外来</div>
+          <h1>
+            お子さまの成長を、<br />
+            検査に基づいて丁寧に評価する外来です。
+          </h1>
+          <p class="hero-sub">
+            「このままで大丈夫かな」「何をしたらいいか分からない」。
+            そんな不安に対して、採血・骨年齢・生活状況をもとに、
+            医師と理学療法士が成長の課題を整理し、必要な介入をご提案します。
+          </p>
+
+          <p class="cta-copy">
+            まずは一度、検査で現在の状態を確認しませんか？
+          </p>
+
+          <div class="button-row">
+            <a class="btn-primary" href="#">初回検査を予約する</a>
+            <a class="btn-secondary" href="#flow">診療の流れを見る</a>
+          </div>
+
+          <div class="hero-note">
+            6〜16歳向け / 完全予約制 / 自費診療
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>こんな方に</h3>
+          <ul>
+            <li>身長の伸びが気になる</li>
+            <li>サプリを試しているが、何が合っているか分からない</li>
+            <li>成長ホルモン治療の前に、まず今の状態を整理したい</li>
+            <li>姿勢や運動、睡眠まで含めて相談したい</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <h2>よくあるお悩み</h2>
+      <p class="section-lead">
+        成長の悩みはあっても、「誰に、どこまで相談してよいか分からない」という声は少なくありません。
+        Dr.Frameでは、検査結果と日常生活の両方を見ながら、現状をわかりやすくご説明します。
+      </p>
+
+      <div class="grid-3">
+        <div class="box">
+          <h3>平均より低い？</h3>
+          <p>今は経過をみてよいのか、早めに確認した方がよいのかを整理します。</p>
+        </div>
+        <div class="box">
+          <h3>何が課題？</h3>
+          <p>食事・睡眠・運動のどこに課題があるのかを丁寧に見ていきます。</p>
+        </div>
+        <div class="box">
+          <h3>不足はある？</h3>
+          <p>必要な検査を通して、不足している栄養素がないかを確認します。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-gray">
+    <div class="container">
+      <h2>Dr.Frameの特徴</h2>
+      <p class="section-lead">
+        感覚的なアドバイスではなく、検査と医療的評価に基づいて、お子さまごとに必要な介入を考えます。
+      </p>
+
+      <div class="grid-3">
+        <div class="box">
+          <h3>検査に基づく評価</h3>
+          <p>
+            採血や骨年齢などをもとに、成長の課題を整理します。
+            感覚ではなく、根拠に基づいてご説明します。
+          </p>
+        </div>
+        <div class="box">
+          <h3>必要な介入だけを提案</h3>
+          <p>
+            全員に同じものを勧めるのではなく、状態に応じて医療用アミノ酸、
+            不足補充、生活改善をご提案します。
+          </p>
+        </div>
+        <div class="box">
+          <h3>運動療法まで一体で対応</h3>
+          <p>
+            理学療法士が月2回、姿勢やジャンプ刺激などを含む運動療法を行い、
+            ご家庭でも続けやすい形に整えます。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="flow">
+    <div class="container">
+      <h2>診療の流れ</h2>
+      <p class="section-lead">
+        初回の評価から、結果説明、処方、継続フォローまで、クリニックで一貫して対応します。
+      </p>
+
+      <div class="grid-4">
+        <div class="box">
+          <div class="flow-step-title">1. 初回相談</div>
+          <p>問診・身長体重・成長歴を確認します。</p>
+        </div>
+        <div class="box">
+          <div class="flow-step-title">2. 検査</div>
+          <p>採血、骨年齢評価、必要に応じて姿勢評価を行います。</p>
+        </div>
+        <div class="box">
+          <div class="flow-step-title">3. 結果説明</div>
+          <p>検査結果をもとに、現在の状態と今後の方針をご説明します。</p>
+        </div>
+        <div class="box">
+          <div class="flow-step-title">4. 継続フォロー</div>
+          <p>処方、生活支援、月2回の運動療法、定期測定を行います。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-gray">
+    <div class="container">
+      <div class="two-col">
+        <div class="box">
+          <h2>料金</h2>
+
+          <div style="margin-top: 32px;">
+            <div class="muted">初回検査</div>
+            <div class="price">11,000円</div>
+            <p>
+              成長幅の確認、レントゲン、採血（必要項目）
+            </p>
+          </div>
+
+          <div style="margin-top: 40px; padding-top: 28px; border-top: 1px solid #e2e8f0;">
+            <div class="muted">定期フォロー</div>
+            <div class="price">49,800円 / 月</div>
+            <p>
+              医療用アミノ酸、結果に応じた不足補充、月2回の運動療法、
+              生活フィードバック、定期測定を含みます。
+            </p>
+          </div>
+        </div>
+
+        <div class="box">
+          <h2>大切なお知らせ</h2>
+          <ul>
+            <li>本外来は、お子さまの成長を医学的に評価し、必要な介入をご提案する自費診療プログラムです。</li>
+            <li>成長の程度には個人差があり、一定の結果を保証するものではありません。</li>
+            <li>検査結果により、専門医療機関での追加評価をご提案する場合があります。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <h2>まずは一度、検査で現在の状態を確認しませんか？</h2>
+      <p>
+        何を始めるべきか迷っている段階でも構いません。
+        まずは検査を通して、お子さまの成長の状態を一緒に整理していきます。
+      </p>
+      <div class="button-row" style="justify-content: center;">
+        <a class="btn-primary" href="#">初回検査を予約する</a>
+        <a class="btn-secondary" href="#" style="border-color: rgba(255,255,255,0.7); color: white; background: transparent;">
+          お問い合わせ
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p><strong>Dr.Frame 高身長外来</strong></p>
+      <p>クリニック名 / 医師名 / 所在地 / 電話番号</p>
+      <p>※ここは実際の情報に置き換えてください。</p>
+    </div>
+  </footer>
+</body>
+</html>
